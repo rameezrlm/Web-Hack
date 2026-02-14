@@ -1,0 +1,6 @@
+{
+  "name": "taakra-2026-mern",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["server", "client"]
+}
